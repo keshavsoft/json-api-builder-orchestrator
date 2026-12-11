@@ -1,6 +1,6 @@
 {
   "name": "json-api-builder-orchestrator",
-  "version": "1.2.3",
+  "version": "1.3.1",
   "description": "Orchestrator for the modular JSON API Builder stages.",
   "type": "module",
   "main": "./src/index.js",
@@ -31,12 +31,12 @@
     "access": "public"
   },
   "dependencies": {
-    "json-api-builder-create-folders": "^1.0.0",
-    "json-api-builder-create-files": "^1.0.0",
-    "json-api-builder-insert-content": "^1.0.0",
-    "json-api-builder-alter-content": "^1.0.0",
-    "json-api-builder-create-app": "^1.2.1",
-    "json-api-builder-create-endpoints": "^1.2.1",
+    "json-api-builder-create-folders": "^1.2.1",
+    "json-api-builder-create-files": "^1.3.1",
+    "json-api-builder-insert-content": "^1.3.2",
+    "json-api-builder-alter-content": "^1.6.1",
+    "json-api-builder-create-app": "^1.4.3",
+    "json-api-builder-create-endpoints": "^1.7.1",
     "json-api-builder-validation": "^1.0.0"
   },
   "license": "MIT",

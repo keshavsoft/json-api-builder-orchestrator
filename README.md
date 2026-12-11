@@ -10,6 +10,8 @@
 
 Part of the modular **[JSON API Builder](https://github.com/keshavsoft/json-api-builder-orchestrator)** ecosystem by [KeshavSoft](https://github.com/keshavsoft).
 
+Full ecosystem docs: **[api-builder-docs](https://keshavsoft.github.io/api-builder-docs/)**.
+
 ---
 
 ## The Story

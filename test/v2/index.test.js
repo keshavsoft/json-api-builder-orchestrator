@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import * as v2 from "../../src/v2/index.js";
+import * as v2 from "../../src/index.js";
 
 const clientRoot = path.dirname(fileURLToPath(import.meta.url));
 const outputRoot = path.join(clientRoot, "output");
